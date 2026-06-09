@@ -1,4 +1,4 @@
-# 📊 Análise de Sentimento e Experiência do Cliente com IA
+# 📊 Desafio Criativo: Extraindo Insights do Feedback de Clientes
 
 ## 📌 Sobre o Projeto
 
